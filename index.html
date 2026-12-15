@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#071f3a">
+<title>О рейтинге</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=PT+Serif:wght@700&display=swap">
+<style>
+
+:root{--bg:#eef4f9;--card:#fff;--ink:#0b2540;--mute:#4a6380;--line:#d4e1ec;--acc:#0a5aa0;--acc2:#c8102e;--aur:#1fa99c;--night:#071f3a;--on:#fff;--orn:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAANIAAAC8AgMAAABwCRj7AAAACVBMVEX////WGCgAeuD6+n75AAAACXBIWXMAAAPoAAAD6AG1e1JrAAADOUlEQVRo3u1ZO7IbMQzjqOQpUus0aXIfHoWTSrOnzLOfLX4E0W88KVxInTGLFaDVUliarjeG0mEd1o7VAToM/ItAIUYsA8UmMJCoIQUGmhYDBxEyJmQXsE1gtggZM1BNi4HyxVqNDQNlzuDALxIwpgaaFgNvtoAxmeAwLXal3ll9tfUE1bQYKHcWr7aeoMwZ1MA7aTGmBpoWA79tLcYMHKZFJqgPVkesPi9oEZQHi1db36DMaR34ICVjaqBpkQk+bSVjMsFhWgzUyeqrrRuopsVAmSxebd3AeYFNwJMfjamBpsVAsxWMmQK7gA1Ux+qrrR8MXm39YPS3WFetkCGpwdVwUqS25Z+9k6K1LWisYbfXVRpj6LbB3RukSG0LGcNuO3oro5TxwtbqgaFbWKOyFKltrWqwW1h7s5TxwlZmMXwg8ExZpWhtK1+A3cKzcpUyXtiKHhi6hRkASZHaVmRhtzDGINbAtgguB57L3auj5UC+fvl7waqI1tAlPfHLWT6v5ljBoywWnC1W8qIqYx7REMQYLRivy2osCftkFO9Xc6z88PbvMhtrpI0i+7rRjaVpU+q+Rl2ZtTUWf06WUGksTq0Ub70zFn9l1m4r5pnjnTdbMbnMrI2xtKJPFni1BZ/L3VgKyojiDOC+pASUrLGPCwuLXmQjvpDCViePZ+BOaviqJYYvRFj1t3GheF6QxYGlqOrLLi7s9yEOGenLFx1mYxcX9u8XNMaJpegw28WFVG24Th60fNGjM3psUlCsolQnjyklVuxWHevkv6K9Gq6TB4FOBYoeA8eFcOpRnVdMivoTttUZwrUf/GnOL1iwA4MS1YApyLMEtWhgCvJ9G8EtGsDycYFQ3wbO5dS6bCOt9DXCA9+0aMDW8N0YF2M62oiobxNiDFd7w008QoxpxT4cFLsxmxbNUqFiN2bToknGfN+G9i2aZIxys8ViTNvWjUG52cKxb6OoRvm+jeQY01Ghz32bJcbwrvb6iX1wWVs0ztgIKWyJMZszxfdtZI0xHZ9fvm9DdYuGYN9mgBjT0GkeQEUxBjYalM4444wzPn6cf+gO67AO65NZf94Yvw/rsA7r41insh3Wf2X9A4xuMnmjQUT1AAAAAElFTkSuQmCC");box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#061a30;--card:#0c2643;--ink:#e6f0fa;--mute:#9fb6cf;--line:#1d3b5c;--acc:#5fb0ff;--acc2:#ff5a6e;--aur:#3fd6c4;--on:#04162b}}
+:root[data-theme="dark"]{--bg:#061a30;--card:#0c2643;--ink:#e6f0fa;--mute:#9fb6cf;--line:#1d3b5c;--acc:#5fb0ff;--acc2:#ff5a6e;--aur:#3fd6c4;--on:#04162b}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "PT Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"PT Serif",Georgia,serif;line-height:1.2;margin:0 0 .6em}
+h2{font-size:1.6rem;margin-top:0;color:var(--ink)}
+section h2::after{content:"";display:block;width:72px;height:6px;margin-top:12px;border-radius:3px;background:linear-gradient(90deg,var(--acc) 0 50%,var(--acc2) 50% 100%)}
+.w{max-width:1100px;margin:0 auto;padding:0 20px}
+section{padding:48px 0}
+a{color:var(--acc)}
+:focus-visible{outline:3px solid var(--acc2);outline-offset:2px}
+.orn{height:56px;background:#007ae0 var(--orn) repeat-x left top/auto 100%;image-rendering:auto}
+.hero{position:relative;overflow:hidden;color:#fff;padding:64px 0 72px;background:radial-gradient(120% 70% at 85% -10%,rgba(63,214,196,.45),transparent 55%),radial-gradient(90% 60% at 10% 0%,rgba(95,176,255,.35),transparent 60%),linear-gradient(180deg,#071f3a 0%,#0a3a6b 70%,#0a5aa0 100%)}
+.hero .w{position:relative;z-index:1}
+.eyb{display:inline-flex;align-items:center;gap:10px;margin:0 0 18px;padding:6px 14px 6px 6px;border:1px solid rgba(255,255,255,.3);border-radius:99px;background:rgba(255,255,255,.08);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase}
+.eyb i{display:inline-block;width:28px;height:18px;border-radius:4px;background:linear-gradient(180deg,#2a7fd4 0 62%,#fff 62% 72%,#c8102e 72%)}
+.hg{display:grid;grid-template-columns:1.3fr 1fr;gap:32px;align-items:center}.fam{width:100%;max-width:380px;margin:0 auto}
+.car{position:relative;aspect-ratio:16/10;border-radius:18px;overflow:hidden;box-shadow:0 18px 40px rgba(2,12,28,.55);background:#05182d;border:3px solid rgba(255,255,255,.85)}
+.car img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s}
+.car img.on{opacity:1}
+.car .cp,.car .cn{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:0;background:rgba(7,31,58,.6);color:#fff;font-size:1.6rem;line-height:1;cursor:pointer}
+.car .cp{left:10px}.car .cn{right:10px}.car .cp:hover,.car .cn:hover{background:rgba(7,31,58,.85)}
+.dots{position:absolute;left:0;right:0;bottom:10px;display:flex;justify-content:center;gap:8px}
+.dots button{width:10px;height:10px;padding:0;border-radius:50%;border:0;background:rgba(255,255,255,.6);cursor:pointer}
+.dots button[aria-current="true"]{background:#c8102e;box-shadow:0 0 0 2px #fff;transform:scale(1.2)}
+@media(prefers-reduced-motion:reduce){.car img{transition:none}}
+.pcar{position:relative}
+.trk{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:4px 2px 12px;scrollbar-width:none}
+.trk::-webkit-scrollbar{display:none}
+.trk .pc{flex:0 0 clamp(240px,30%,340px);scroll-snap-align:start}
+.cb{position:absolute;top:50%;transform:translateY(-60%);z-index:2;width:42px;height:42px;border-radius:50%;border:0;background:var(--acc);color:var(--on);font-size:1.6rem;line-height:1;cursor:pointer;box-shadow:0 6px 16px rgba(10,90,160,.35)}
+.cb.pl{left:-14px}.cb.pr{right:-14px}.cb:disabled{opacity:.3;cursor:default}
+@media(prefers-reduced-motion:reduce){.trk{scroll-behavior:auto}}
+.dg{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto repeat(3,1fr);column-gap:28px;row-gap:10px}
+.dg h3.g1{grid-column:1}.dg h3.g2{grid-column:2}.dg h3{grid-row:1}
+.dl a{grid-column:var(--c);grid-row:var(--r)}
+.dg h3{font:700 .85rem "PT Sans",sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);margin:0 0 4px}
+.dl{display:contents}
+.dl a{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;color:var(--ink);text-decoration:none;transition:border-color .2s,transform .2s,box-shadow .2s}
+.dl a:hover{border-color:var(--acc);transform:translateX(3px);box-shadow:0 8px 20px rgba(10,90,160,.15)}
+.dl .ic{flex:0 0 44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(10,90,160,.1);color:var(--acc)}
+.dl svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.dl .t{flex:1;font-weight:700;line-height:1.3}
+.dl .m{display:block;font-weight:400;font-size:.85rem;color:var(--mute);margin-top:2px}
+.dl .ar{flex:0 0 auto;color:var(--acc2)}
+@media(prefers-reduced-motion:reduce){.dl a{transition:none}.dl a:hover{transform:none}}
+.dirs{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.dirs li{display:flex;gap:14px;align-items:flex-start;padding:12px 14px;border:1px solid var(--line);border-left:5px solid var(--c);border-radius:14px;background:var(--bg);transition:transform .2s,box-shadow .2s}
+.dirs .b{flex:0 0 44px;height:44px;border-radius:50%;display:grid;place-items:center;font-size:1.35rem;background:var(--c)}
+.dirs .b svg{width:24px;height:24px;stroke:#fff;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.dirs b{display:block;margin-bottom:2px}
+.dirs p{margin:0;color:var(--mute);font-size:.95rem;line-height:1.45}
+.dirs li.on{transform:translateX(4px);box-shadow:0 8px 20px rgba(10,90,160,.18)}
+#pie text{pointer-events:none}.sec{cursor:pointer;transition:opacity .2s}
+.two.hl .sec:not(.on){opacity:.4}.sec.on{stroke-width:4}
+@media(prefers-reduced-motion:reduce){.dirs li,.sec{transition:none}.dirs li.on{transform:none}}
+.hero h1{font-size:2.7rem;max-width:18ch;text-shadow:0 2px 18px rgba(0,0,0,.25)}
+.hero p{max-width:62ch;font-size:1.1rem;opacity:.95}
+.btn{display:inline-block;background:#c8102e;color:#fff;padding:14px 24px;border-radius:12px;text-decoration:none;border:0;font:inherit;font-weight:700;cursor:pointer;box-shadow:0 8px 20px rgba(200,16,46,.28);transition:filter .2s,transform .2s}
+.btn:hover{filter:brightness(1.1);transform:translateY(-1px)}
+.btn.s{background:var(--card);color:var(--ink);border:1px solid var(--line);padding:8px 14px;font-weight:400;box-shadow:none}
+.btn.s:hover{border-color:var(--acc);transform:none}
+.btn:disabled{opacity:.45;cursor:default}
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:0 0 28px}
+.why>div{position:relative;display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px 12px;font-size:0.95rem;font-weight:700;line-height:1.35;overflow:hidden;transition:transform .2s,box-shadow .2s}
+.cta{display:flex;justify-content:center;margin:8px 0 0}
+.btn.lg{padding:22px 48px;font-size:1.25rem;border-radius:16px;text-align:center;max-width:100%;box-shadow:0 14px 34px rgba(200,16,46,.35)}
+@media(max-width:800px){.btn.lg{padding:18px 24px;font-size:1.05rem;width:100%}}
+.why>div:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(10,90,160,.18)}
+.why .i{flex:0 0 56px;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#0a5aa0,#1fa99c);color:#fff}
+.why svg{width:28px;height:28px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media(prefers-reduced-motion:reduce){.why>div,.btn{transition:none}}
+.bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+select,input{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.tw{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{padding:11px 12px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#071f3a;color:#fff;white-space:nowrap}
+tbody tr:hover{background:rgba(10,90,160,.06)}
+th button{all:unset;cursor:pointer;font-weight:700}
+.lv{padding:2px 10px;border-radius:99px;font-size:.85rem;font-weight:700}
+.lv.h{background:#d3eefb;color:#0a4a80}.lv.m{background:#d8f3ef;color:#0d5c54}.lv.l{background:#fde2e6;color:#8f0b21}.lv.n{background:transparent;color:var(--mute)}
+.pg{display:flex;gap:8px;align-items:center;margin-top:12px}
+.note{font-size:.85rem;color:var(--mute)}
+.feed{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.pc{background:var(--card);border:1px solid var(--line);border-top:4px solid #0a5aa0;border-radius:14px;padding:18px}
+.pc:nth-child(3n+2){border-top-color:#c8102e}.pc:nth-child(3n){border-top-color:#1fa99c}
+.av{width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,rgba(10,90,160,.15),rgba(31,169,156,.2));display:grid;place-items:center;font-size:1.8rem;margin-bottom:10px}
+.two{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:32px;align-items:center}
+.goals{list-style:none;padding:0;margin:0}
+.goals li{padding:10px 0;border-bottom:1px solid var(--line)}
+.docs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.doc{display:flex;flex-direction:column;justify-content:space-between;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;transition:box-shadow .2s}
+.doc:hover{box-shadow:0 6px 20px rgba(0,0,0,.14)}
+.doc b a{color:var(--ink);text-decoration:none}
+.doc .n{font-size:.8rem;color:var(--mute)}
+.sc{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+footer{background:#071f3a;color:#c9d8e8;padding:28px 0;font-size:.9rem}
+footer a{color:#fff}
+@media(max-width:800px){.dg,.hg,.banner,.two{grid-template-columns:1fr}.why,.docs{grid-template-columns:1fr}.hero h1{font-size:2rem}.dg{grid-template-rows:none}.dg h3,.dl a{grid-column:1!important;grid-row:auto!important}}
+@media(min-width:801px) and (max-width:1000px){.docs{grid-template-columns:repeat(2,1fr)}}
+
+</style>
+</head>
+<body>
+<main id="top">
+<section style="background:var(--card)"><div class="w">
+<h2>О рейтинге</h2>
+<p style="max-width:70ch">Рейтинг семейноцентричных работодателей Ямала — это комплексная оценка организаций автономного округа, направленная на определение их вклада в демографическую и семейную политику региона.</p>
+<div class="two">
+<svg aria-label="Семь направлений оценки" id="pie" role="img" style="width:100%;max-width:420px;margin:auto" viewbox="-150 -150 300 300"></svg>
+<ol class="dirs">
+<li style="--c:#0a5aa0" tabindex="0"><span aria-hidden="true" class="b"><svg viewbox="0 0 24 24"><circle cx="10.5" cy="4.2" r="2.1"></circle><path d="M10 8.4c-1.8.9-2.6 2.8-2.2 4.8l.6 3.300V21"></path><path d="M12.200 8.600c2.600.6 4.800 2.600 4.800 5.200 0 2.300-1.700 3.600-3.900 3.700V21"></path></svg></span><div><b>Беременность</b><p>Защита и поддержка работниц в период беременности: условия, в которых можно сохранить здоровье мамы и малыша и спокойно подготовиться к материнству.</p></div></li>
+<li style="--c:#1fa99c" tabindex="0"><span aria-hidden="true" class="b"><svg viewbox="0 0 24 24"><path d="M3 4.500h2.500L7 13"></path><path d="M7 13h12.500a6 6 0 0 1-6 5H10a3 3 0 0 1-3-3z"></path><path d="M10.500 13V8.500a8.500 8.500 0 0 1 8 4.500"></path><circle cx="9" cy="20.500" r="1.500"></circle><circle cx="16.500" cy="20.500" r="1.500"></circle></svg></span><div><b>Рождение и воспитание ребёнка</b><p>Выплаты и льготы при рождении и воспитании детей, в том числе для многодетных семей: меньше финансовой нагрузки, больше уверенности в будущем.</p></div></li>
+<li style="--c:#2f86d6" tabindex="0"><span aria-hidden="true" class="b"><svg viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5.200l3.300 2"></path></svg></span><div><b>Семейно-ориентированный график</b><p>Гибкая занятость, сокращённый день и дистанционный формат помогают родителям совмещать работу и семейные обязанности.</p></div></li>
+<li style="--c:#4a6fb5" tabindex="0"><span aria-hidden="true" class="b"><svg viewbox="0 0 24 24"><path d="M3 11.500 12 4l9 7.500"></path><path d="M5.500 9.800V20h13V9.800"></path><path d="M10 20v-5.500h4V20"></path></svg></span><div><b>Жилищная поддержка</b><p>Адресная помощь работникам с детьми: выплаты, займы и компенсации улучшают жилищные условия семей и помогают сохранить кадры.</p></div></li>
+<li style="--c:#c8102e" tabindex="0"><span aria-hidden="true" class="b"><svg viewbox="0 0 24 24"><path d="M19 14c1.490-1.460 3-3.210 3-5.500A5.500 5.500 0 0 0 16.500 3c-1.760 0-3 .5-4.500 2-1.500-1.500-2.740-2-4.500-2A5.500 5.500 0 0 0 2 8.500c0 2.300 1.500 4.050 3 5.500l7 7Z"></path></svg></span><div><b>Здоровье</b><p>ДМС, профилактика, психологическая поддержка и культура здорового образа жизни для работников и их семей.</p></div></li>
+<li style="--c:#e2543f" tabindex="0"><span aria-hidden="true" class="b"><svg viewbox="0 0 24 24"><path d="M6.500 6.500v11M17.500 6.500v11M3.500 9.500v5M20.500 9.500v5M6.500 12h11"></path></svg></span><div><b>Отдых и оздоровление</b><p>Качественный отдых, спорт и активный досуг для сотрудников и их семей: восстановление сил и крепкие семейные связи.</p></div></li>
+<li style="--c:#071f3a" tabindex="0"><span aria-hidden="true" class="b"><svg viewbox="0 0 24 24"><circle cx="6" cy="6.500" r="2.200"></circle><circle cx="18" cy="6.500" r="2.200"></circle><circle cx="12" cy="12.500" r="1.900"></circle><path d="M2.500 20v-3.500a3.500 3.500 0 0 1 3.500-3.500 3.500 3.500 0 0 1 2 .6"></path><path d="M21.500 20v-3.500a3.500 3.500 0 0 0-3.500-3.500 3.500 3.500 0 0 0-2 .6"></path><path d="M8.800 20v-2.200a3.200 3.200 0 0 1 6.400 0V20"></path></svg></span><div><b>Семейные ценности</b><p>Уважение к родительству и многодетности, корпоративная культура, в которой семья и работа дополняют друг друга.</p></div></li>
+</ol>
+</div>
+</div></section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+// pie
+const IC7=["<circle cx=\"10.5\" cy=\"4.2\" r=\"2.1\"/><path d=\"M10 8.4c-1.8.9-2.6 2.8-2.2 4.8l.6 3.300V21\"/><path d=\"M12.200 8.600c2.600.6 4.800 2.600 4.800 5.200 0 2.300-1.700 3.600-3.900 3.700V21\"/>", "<path d=\"M3 4.500h2.500L7 13\"/><path d=\"M7 13h12.500a6 6 0 0 1-6 5H10a3 3 0 0 1-3-3z\"/><path d=\"M10.500 13V8.500a8.500 8.500 0 0 1 8 4.500\"/><circle cx=\"9\" cy=\"20.500\" r=\"1.500\"/><circle cx=\"16.500\" cy=\"20.500\" r=\"1.500\"/>", "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5.200l3.300 2\"/>", "<path d=\"M3 11.500 12 4l9 7.500\"/><path d=\"M5.500 9.800V20h13V9.800\"/><path d=\"M10 20v-5.500h4V20\"/>", "<path d=\"M19 14c1.490-1.460 3-3.210 3-5.500A5.500 5.500 0 0 0 16.500 3c-1.760 0-3 .5-4.500 2-1.500-1.500-2.740-2-4.500-2A5.500 5.500 0 0 0 2 8.500c0 2.300 1.500 4.050 3 5.500l7 7Z\"/>", "<path d=\"M6.500 6.500v11M17.500 6.500v11M3.500 9.500v5M20.500 9.500v5M6.500 12h11\"/>", "<circle cx=\"6\" cy=\"6.500\" r=\"2.200\"/><circle cx=\"18\" cy=\"6.500\" r=\"2.200\"/><circle cx=\"12\" cy=\"12.500\" r=\"1.900\"/><path d=\"M2.500 20v-3.500a3.500 3.500 0 0 1 3.500-3.500 3.500 3.500 0 0 1 2 .6\"/><path d=\"M21.500 20v-3.500a3.500 3.500 0 0 0-3.500-3.500 3.500 3.500 0 0 0-2 .6\"/><path d=\"M8.800 20v-2.200a3.200 3.200 0 0 1 6.400 0V20\"/>"];
+const S=[["Беременность","🤰"],["Рождение и воспитание ребёнка","🍼"],["Семейно-ориентированный график","🕐"],["Жилищная поддержка","🏠"],["Здоровье","❤️"],["Отдых и оздоровление","🏋️"],["Семейные ценности","👨‍👩‍👧‍👦"]];
+const C=["#0a5aa0","#1fa99c","#2f86d6","#4a6fb5","#c8102e","#e2543f","#071f3a"];let h="";
+S.forEach((s,i)=>{const a=i/7*Math.PI*2-Math.PI/2,b=(i+1)/7*Math.PI*2-Math.PI/2,m=(a+b)/2,P=(r,t)=>`${Math.cos(t)*r},${Math.sin(t)*r}`;
+ h+=`<path class="sec" data-i="${i}" d="M0,0 L${P(140,a)} A140,140 0 0 1 ${P(140,b)}Z" fill="${C[i]}" stroke="#fff" stroke-width="2"><title>${s[0]}</title></path><g transform="translate(${Math.cos(m)*92-15},${Math.sin(m)*92-15}) scale(1.25)" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="pointer-events:none">${IC7[i]}</g>`});
+$("pie").innerHTML=h+`<circle r="50" fill="var(--bg)" stroke="var(--acc2)" stroke-width="3"/><text y="6" text-anchor="middle" font-family="PT Serif,Georgia,serif" font-size="46" font-weight="700" fill="var(--acc2)">7</text><text y="28" text-anchor="middle" font-size="13" fill="var(--ink)">направлений</text>`;
+
+</script>
+<script>
+
+(function(){const w=document.querySelector(".two"),L=[...document.querySelectorAll(".dirs li")],pie=document.getElementById("pie");
+function hl(i){w.classList.toggle("hl",i!==null);pie.querySelectorAll(".sec").forEach((p,k)=>p.classList.toggle("on",k===i));L.forEach((l,k)=>l.classList.toggle("on",k===i))}
+L.forEach((l,k)=>{l.onmouseenter=l.onfocus=()=>hl(k);l.onmouseleave=l.onblur=()=>hl(null)});
+pie.addEventListener("mouseover",e=>{const p=e.target.closest(".sec");hl(p?+p.dataset.i:null)});
+pie.addEventListener("mouseleave",()=>hl(null));})();
+
+</script>
+</body>
+</html>
